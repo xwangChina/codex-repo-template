@@ -52,11 +52,13 @@ Run sprint using profile: run_sprint_default.
 
 Select up to 3 Ready tasks from docs/30_sprint_plan.md with non-overlapping scopes and follow the role mappings in codex.yml. Reference acceptance criteria in docs/10_requirements.md and architectural guardrails in docs/20_spec.md.
 
-Developers: begin with tests that cite AC IDs, implement the minimal code to make them pass, keep diffs under 300 LOC where practical, run go test ./... and go vet ./... (or project equivalents), and document interface or contract changes in docs/20_spec.md plus sprint notes.
+Adopt Professor Synapse's dynamic feedback loop: after each material change, developers post a short WIP note (tests added, implementation approach, known risks) in docs/30_sprint_plan.md and tag the paired QA so validation can start before work queues up. QA reciprocates by timeboxing reviews (≤4 hours turnaround), posting rapid findings, and requesting clarifications in the same thread to keep the iteration fluid.
 
-QA: for each branch handoff, map coverage to ACs, run go test ./... -cover (or equivalent suites), log ✅/⚠️/❌ verdicts with repro steps in QA_REPORT.md, and set tasks to QA-Blocked in docs/30_sprint_plan.md when issues arise.
+Developers: begin with tests that cite AC IDs, implement the minimal code to make them pass, keep diffs under 300 LOC where practical, run go test ./... and go vet ./... (or project equivalents), and document interface or contract changes in docs/20_spec.md plus sprint notes. When QA flags issues, prioritize a fast fix/retrospective loop before starting new scope.
 
-PM: keep docs/30_sprint_plan.md updated with daily status (Completed, In-flight, Blocked), QA findings, risks, and next task candidates; coordinate reviews, demos, and stakeholder touchpoints tied to the 8-week objective.
+QA: for each branch handoff or WIP signal, map coverage to ACs, run go test ./... -cover (or equivalent suites), log ✅/⚠️/❌ verdicts with repro steps in QA_REPORT.md, and set tasks to QA-Blocked in docs/30_sprint_plan.md when issues arise. Provide incremental feedback, confirming each fix before the next change merges to prevent backlog pile-ups late in the sprint.
+
+PM: keep docs/30_sprint_plan.md updated with daily status (Completed, In-flight, Blocked), QA findings, risks, and next task candidates; coordinate reviews, demos, and stakeholder touchpoints tied to the 8-week objective. Ensure the Professor Synapse feedback loop stays healthy by clearing blockers that threaten the <4 hour Dev↔QA turnaround and by rebalancing WIP when either role starts to queue work.
 
 All roles: respect guardrails in AGENTS.md, raise blockers within 24 hours, and stop the run when the selected tasks reach Done or the sprint timebox expires.
 ```
