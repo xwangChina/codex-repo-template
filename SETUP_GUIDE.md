@@ -5,10 +5,10 @@ Use this guide to turn the template into a fully configured Codex Cloud project.
 ## 1. Codex Cloud Agent Checklist
 
 1. **Create the repository skeleton**
-   - Copy the contents of `repo-template/` into the new repository root.
+   - Generate a new repository from this template (via GitHub's **Use this template** button or an equivalent `gh` workflow).
    - Ensure the Git default branch is `main` and commit the initial scaffold.
 2. **Configure git remotes**
-   - Execute the bootstrap commands defined in `repo-template/codex.yml` (`orchestration.bootstrap.run`).
+   - Execute the bootstrap commands defined in `codex.yml` (`orchestration.bootstrap.run`).
 3. **Verify workspace files**
    - Confirm the `docs/` directory includes each markdown template.
    - Confirm `AGENTS.md`, `codex.yml`, `QA_REPORT.md`, and `REVIEW.md` are present at the repository root.
