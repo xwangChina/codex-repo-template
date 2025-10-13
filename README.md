@@ -1,5 +1,10 @@
 # Codex Cloud Multi-Agent Repo Template
 
-This template packages the core guardrails, documents, and orchestration files used by the go-log-parser project so they can be reused when spinning up a brand-new Codex Cloud workspace. Drop the `repo-template/` folder into a fresh Git repository (or copy its files into an empty directory) to start with the same multi-agent workflow conventions, role boundaries, and documentation scaffolding.
+This repository is published as a GitHub template so new projects can inherit the multi-agent workflow conventions used by the go-log-parser effort. Choose **Use this template** (or clone the repository directly) and you will receive the guardrails, documentation scaffolding, and orchestration files already staged at the repository root.
 
-The companion [setup guide](SETUP_GUIDE.md) explains how both Codex Cloud agents and human collaborators should finish the bootstrap process, author the first vision document, and prepare prompt packs before development begins.
+Key components include:
+- `AGENTS.md`, `QA_REPORT.md`, and `REVIEW.md` for role coordination and QA tracking.
+- `codex.yml` with default Codex Cloud orchestration profiles.
+- A `docs/` directory containing product vision, requirements, specification, sprint planning, and prompt templates.
+
+After generating a repository from this template, follow the [setup guide](SETUP_GUIDE.md) to finish bootstrapping the workspace for Codex Cloud agents and human collaborators.
