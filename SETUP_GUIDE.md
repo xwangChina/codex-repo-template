@@ -10,25 +10,25 @@ Use this guide to turn the template into a fully configured Codex Cloud project.
 2. **Configure git remotes**
    - Execute the bootstrap commands defined in `codex.yml` (`orchestration.bootstrap.run`).
 3. **Verify workspace files**
-   - Confirm the `docs/` directory includes each markdown template.
+   - Confirm the `docs/bootstrap/` directory includes each markdown template.
    - Confirm `AGENTS.md`, `codex.yml`, `QA_REPORT.md`, and `REVIEW.md` are present at the repository root.
 4. **Record initial tasks**
    - Open `docs/30_sprint_plan.md` and add a single `Ready` task instructing a human to finalize the vision and requirements documents.
 5. **Hand off to humans**
-   - Leave a note in the Codex Cloud project log pointing to this setup guide and the `docs/00_vision_template.md` instructions.
+   - Leave a note in the Codex Cloud project log pointing to this setup guide and the `docs/bootstrap/00_vision_template.md` instructions.
 
 ## 2. Human Maintainer Checklist
 
 1. **Author the product vision**
-   - Duplicate `docs/00_vision_template.md` into `docs/00_vision.md` and describe the product narrative, success metrics, and release milestones.
+   - Duplicate `docs/bootstrap/00_vision_template.md` into `docs/00_vision.md` and describe the product narrative, success metrics, and release milestones.
 2. **Define requirements and acceptance criteria**
-   - Use `docs/10_requirements_template.md` to capture numbered requirements, ACs, and edge cases.
+   - Use `docs/bootstrap/10_requirements_template.md` to capture numbered requirements, ACs, and edge cases.
 3. **Outline the technical specification**
-   - Convert `docs/20_spec_template.md` into the working spec, mapping system boundaries, data contracts, and any shared schemas.
+   - Convert `docs/bootstrap/20_spec_template.md` into the working spec, mapping system boundaries, data contracts, and any shared schemas.
 4. **Plan the initial sprint**
    - Update `docs/30_sprint_plan.md` with backlog items, owners, statuses, and QA expectations.
 5. **Prepare sprint prompts**
-   - Customize `docs/40_sprint_prompt_template.md` with the first TDD prompt pack for developers, QA, and PM.
+   - Customize `docs/operator_prompts/40_sprint_prompt.md` using `docs/bootstrap/40_sprint_prompt_template.md` so humans and agents share the same kickoff guidance.
 6. **Fill guardrail docs**
    - Review `QA_REPORT.md`, `REVIEW.md`, and `AGENTS.md` to confirm the workflows and adjust for project-specific nuances.
 7. **Kick off Codex Cloud agents**
